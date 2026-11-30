@@ -8,4 +8,5 @@ created new branch called Julius
 8th line added
 9th lined added from remote
 10th lined added from remote
-11th line added by Developer 2
+11th line added by Developer 2 and Dev 1
+
